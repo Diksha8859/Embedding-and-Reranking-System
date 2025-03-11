@@ -40,7 +40,7 @@ def calculate_matching_queries(before_data: List[Dict[str, Any]], predicted_data
 
 def main():
     before_file = "/home/shtlp_0010/Desktop/Embedding_Reranking/search_results/reranked_results.jsonl"
-    predicted_file = "/home/shtlp_0010/Desktop/Embedding_Reranking/assets/customerarticlesevalset3 (copy).jsonl"
+    predicted_file = "/home/shtlp_0010/Desktop/Embedding_Reranking/assets/customer.jsonl"
 
     with open(before_file, 'r') as before_f:
         before_data = [json.loads(line) for line in before_f]
