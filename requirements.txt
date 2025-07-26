@@ -2,3 +2,7 @@ numpy
 pymongo
 sentence-transformers
 PyPDF2
+python-dotenv
+tqdm
+langchain
+docling
